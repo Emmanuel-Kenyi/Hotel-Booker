@@ -1,0 +1,20 @@
+{
+  "name": "hotel-booker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack hotel booking platform with separated React frontend and Django REST backend.",
+  "scripts": {
+    "dev": "concurrently \"backend\\.venv\\Scripts\\python.exe backend\\manage.py runserver 0.0.0.0:8000\" \"npm run dev --workspace frontend\"",
+    "build": "npm run build --workspace frontend",
+    "start": "backend\\.venv\\Scripts\\python.exe backend\\manage.py runserver 0.0.0.0:8000",
+    "lint": "npm run lint --workspace frontend",
+    "migrate": "backend\\.venv\\Scripts\\python.exe backend\\manage.py migrate",
+    "seed": "backend\\.venv\\Scripts\\python.exe backend\\manage.py seed_demo"
+  },
+  "workspaces": [
+    "frontend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

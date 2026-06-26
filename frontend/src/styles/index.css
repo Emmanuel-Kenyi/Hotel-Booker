@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8fafc;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(239, 111, 97, 0.16), transparent 26rem),
+    radial-gradient(circle at top right, rgba(15, 118, 110, 0.14), transparent 28rem),
+    #f8fafc;
+  color: #111827;
+}
+
+.dark body {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass {
+    @apply border border-white/50 bg-white/80 shadow-soft backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/75;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-coral focus:ring-offset-2 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200;
+  }
+
+  .btn-soft {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-coral hover:text-coral dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-3 text-sm text-slate-900 outline-none transition focus:border-coral focus:ring-2 focus:ring-coral/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold tracking-normal text-slate-950 dark:text-white sm:text-3xl;
+  }
+}
